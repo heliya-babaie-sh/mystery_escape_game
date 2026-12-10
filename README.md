@@ -52,7 +52,7 @@ git status
 
 ![forth_pc](image\forth.png)
 
-![third_pc](image\third.png)
+![finally](image\finally.png)
 
 
 
